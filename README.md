@@ -38,8 +38,8 @@ https://github.com/user-attachments/assets/ed358361-cdc1-464f-a855-0a270c3fb419
 ### 🪜 Step 1 — Clone and Install
 
 ```bash
-git clone https://github.com/Rabnail-SOL/Four.meme-Bundler.git
-cd four-meme-bundler
+git clone https://github.com/santa0103/meme-Bundler.git
+cd meme-bundler
 npm install
 ```
 
@@ -74,15 +74,5 @@ This tool allows you to:
 - Configure token purchase parameters.
 
 - Perform bundled token buys efficiently on four.meme.
-
-
-
-## 👤 **Author**
-
-Discord: rabnail_15 in discord
-
-Twitter: [@Rabnail_SOL](https://twitter.com/Rabnail_SOL)   
-
-Telegram: [@Rabnail_SOL](https://t.me/Rabnail_SOL)   
 
 You can always find me here, for help, or for other projects.
